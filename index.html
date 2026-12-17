@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase - Online Shopping</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+        <div class="logo">
+            <h1>Shop<span>Ease</span></h1>
+            <p>Explore More, Shop More!</p>
+        </div>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search for products, brands and more..."
+            >
+            <button id="searchBtn">🔍</button>
+        </div>
+
+        <button class="cart-button" id="cartButton">
+            🛒 Cart <span id="cartCount">0</span>
+        </button>
+    </header>
+
+    <!-- CATEGORY NAVIGATION -->
+    <nav class="category-nav">
+    <button class="category-btn active" data-category="All">All</button>
+    <button class="category-btn" data-category="Electronics">Electronics</button>
+    <button class="category-btn" data-category="Fashion">Fashion</button>
+    <button class="category-btn" data-category="Accessories">Accessories</button>
+    <button class="category-btn" data-category="Home">Home</button>
+    <button class="category-btn" data-category="Beauty">Beauty</button>
+    <button class="category-btn" data-category="Sports">Sports</button>
+    <button class="category-btn" data-category="Books">Books</button>
+    <button class="category-btn" data-category="Toys">Toys</button>
+    <button class="category-btn" data-category="Grocery">Grocery</button>
+</nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <p class="hero-tag">BIG SHOPPING DAYS</p>
+            <h2>Discover Amazing Products!</h2>
+            <p>Find your favourite products at exciting prices.</p>
+            <button id="shopNowBtn">Shop Now →</button>
+        </div>
+        <div class="hero-icon">🛍️</div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features">
+        <div>🚚 <span>Free Delivery</span></div>
+        <div>💳 <span>Secure Shopping</span></div>
+        <div>⭐ <span>Quality Products</span></div>
+        <div>🎁 <span>Great Offers</span></div>
+    </section>
+
+    <!-- PRODUCT SECTION -->
+    <main class="products-section" id="productsSection">
+
+        <div class="section-heading">
+            <div>
+                <h2>Featured Products</h2>
+                <p>Explore our latest collection</p>
+            </div>
+            <span id="productCount"></span>
+        </div>
+
+        <div class="product-grid" id="productContainer">
+            <!-- Products are added using JavaScript -->
+        </div>
+
+    </main>
+
+    <!-- SHOPPING CART -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <aside class="cart-panel" id="cartPanel">
+
+        <div class="cart-header">
+            <h2>🛒 Your Cart</h2>
+            <button id="closeCart" class="close-btn">✕</button>
+        </div>
+
+        <div id="cartItems" class="cart-items">
+            <!-- Cart items appear here -->
+        </div>
+
+        <div class="cart-footer">
+            <div class="total-row">
+                <span>Total Amount:</span>
+                <strong id="cartTotal">₹0</strong>
+            </div>
+
+            <button id="checkoutBtn" class="checkout-btn">
+                Proceed to Checkout
+            </button>
+        </div>
+
+    </aside>
+
+    <!-- NOTIFICATION -->
+    <div id="notification" class="notification"></div>
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>ShopEase</h2>
+        <p>Explore More, Shop More!</p>
+        <p>© 2026 ShopEase. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
